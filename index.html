@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en" data-l="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Imane Mourid · Data & AI Engineer</title>
+<meta name="description" content="Imane Mourid, Data & AI Engineer in Casablanca: generative AI, business intelligence and data science.">
+<meta name="author" content="Imane Mourid">
+<link rel="canonical" href="https://imen-mo.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Imane Mourid · Data & AI Engineer">
+<meta property="og:description" content="Generative AI, business intelligence and data science. Capgemini Engineering, Casablanca.">
+<meta property="og:url" content="https://imen-mo.github.io/">
+<meta property="og:image" content="https://imen-mo.github.io/thumb.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#F6F3EC">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%231B2A3A'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' fill='%23C9A66B' text-anchor='middle'%3EIM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F6F3EC; --paper2:#EFEAE0; --ink:#16191E; --soft:#4A505A; --mute:#7C818A;
+  --navy:#1B2A3A; --brass:#9C7A45; --brass2:#C9A66B; --rule:#DDD6C8;
+  --serif:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  --sans:'IBM Plex Sans',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;-webkit-text-size-adjust:100%}
+body{background:var(--paper);color:var(--ink);font:300 16.5px/1.7 var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+::selection{background:var(--navy);color:var(--paper)}
+[data-l=en] .fr,[data-l=fr] .en{display:none!important}
+a{color:inherit;text-decoration:none}
+.w{max-width:1180px;margin:0 auto;padding:0 clamp(22px,5vw,56px)}
+.eyebrow{font:500 11.5px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;color:var(--brass)}
+.serif{font-family:var(--serif)}
+.u{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .5s var(--ease);padding-bottom:2px}
+.u:hover,.u:focus-visible{background-size:100% 1px}
+:focus-visible{outline:1px solid var(--brass);outline-offset:4px}
+
+/* header */
+header{position:fixed;inset:0 0 auto;z-index:20;transition:background .4s,border-color .4s;border-bottom:1px solid transparent}
+header.s{background:rgba(246,243,236,.92);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-color:var(--rule)}
+header .w{display:flex;align-items:center;justify-content:space-between;height:76px}
+.mark{font:500 22px/1 var(--serif);letter-spacing:.02em}
+.mark i{font-style:normal;color:var(--brass)}
+nav{display:flex;align-items:center;gap:34px;font-size:13.5px;letter-spacing:.04em}
+nav a{color:var(--soft)} nav a:hover{color:var(--ink)}
+.lang{display:flex;gap:2px;font-size:12px;letter-spacing:.14em;border-left:1px solid var(--rule);padding-left:26px}
+.lang button{all:unset;cursor:pointer;padding:6px 6px;color:var(--mute);transition:color .3s}
+.lang button[aria-pressed=true]{color:var(--ink);font-weight:500}
+@media(max-width:820px){nav .nl{display:none} .lang{border:0;padding:0}}
+
+/* hero */
+.hero{min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:center;padding:130px 0 60px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:clamp(40px,7vw,110px);align-items:end}
+.hero h1{font:400 clamp(46px,7.2vw,104px)/.98 var(--serif);letter-spacing:-.015em;margin:26px 0 34px}
+.hero h1 em{font-style:italic;color:var(--brass)}
+.lede{font-size:clamp(17px,1.5vw,19.5px);color:var(--soft);max-width:34em;line-height:1.75}
+.facts{border-top:1px solid var(--ink)}
+.facts div{display:grid;grid-template-columns:118px 1fr;gap:14px;padding:15px 0;border-bottom:1px solid var(--rule);font-size:14.5px}
+.facts dt{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.facts dd{color:var(--ink)}
+.hero-foot{display:flex;justify-content:space-between;align-items:center;margin-top:clamp(50px,9vh,96px);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+.scroll{display:flex;align-items:center;gap:14px}
+.scroll span{display:block;width:56px;height:1px;background:var(--rule);position:relative;overflow:hidden}
+.scroll span::after{content:"";position:absolute;inset:0;background:var(--brass);transform:translateX(-100%);animation:sl 2.8s var(--ease) infinite}
+@keyframes sl{60%,100%{transform:translateX(100%)}}
+@media(max-width:900px){.hero-grid{grid-template-columns:1fr}.hero{min-height:auto}}
+
+/* sections */
+section{padding:clamp(80px,12vw,150px) 0;border-top:1px solid var(--rule)}
+.sh{display:grid;grid-template-columns:1fr 2.2fr;gap:40px;margin-bottom:clamp(44px,6vw,76px);align-items:end}
+.sh h2{font:400 clamp(38px,4.6vw,62px)/1.02 var(--serif);letter-spacing:-.01em}
+.sh p{color:var(--soft);max-width:36em;justify-self:end}
+.sh .eyebrow{display:block;margin-bottom:18px}
+@media(max-width:900px){.sh{grid-template-columns:1fr}.sh p{justify-self:start}}
+
+/* work index */
+.work{border-top:1px solid var(--ink)}
+.item{border-bottom:1px solid var(--rule)}
+.row{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:70px 1fr auto 44px;gap:22px;align-items:baseline;padding:30px 0;position:relative}
+.row::before{content:"";position:absolute;inset:0 -18px;background:var(--paper2);opacity:0;transition:opacity .45s var(--ease);z-index:-1}
+.row:hover::before,.item.open .row::before{opacity:1}
+.num{font:400 15px var(--serif);font-style:italic;color:var(--brass)}
+.ttl{font:400 clamp(26px,3vw,38px)/1.15 var(--serif);transition:transform .5s var(--ease)}
+.row:hover .ttl{transform:translateX(8px)}
+.meta{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);white-space:nowrap}
+.pm{width:15px;height:15px;position:relative;justify-self:end;align-self:center}
+.pm::before,.pm::after{content:"";position:absolute;left:0;top:7px;width:15px;height:1px;background:var(--ink);transition:transform .5s var(--ease)}
+.pm::after{transform:rotate(90deg)}
+.item.open .pm::after{transform:rotate(0)}
+.body{display:grid;grid-template-rows:0fr;transition:grid-template-rows .6s var(--ease)}
+.item.open .body{grid-template-rows:1fr}
+.body>div{overflow:hidden}
+.detail{display:grid;grid-template-columns:70px 1.3fr 1fr;gap:22px;padding:4px 0 40px}
+.detail .sum{font-size:17px;color:var(--soft);grid-column:2}
+.detail dl{grid-column:3;font-size:14px}
+.detail dl div{display:grid;grid-template-columns:92px 1fr;gap:10px;padding:9px 0;border-top:1px solid var(--rule)}
+.detail dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);padding-top:3px}
+.note{font-size:13px;color:var(--mute);margin-top:26px;font-style:italic;font-family:var(--serif);font-size:16px}
+@media(max-width:820px){.row{grid-template-columns:44px 1fr 24px}.meta{display:none}.detail{grid-template-columns:1fr}.detail .sum,.detail dl{grid-column:1}}
+
+/* approach */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--ink)}
+.step{padding:34px 30px 10px 0;border-right:1px solid var(--rule);margin-right:30px}
+.step:last-child{border:0;margin:0}
+.step .n{font:italic 400 44px/1 var(--serif);color:var(--brass)}
+.step h3{font:500 25px/1.2 var(--serif);margin:22px 0 12px}
+.step p{font-size:15px;color:var(--soft)}
+@media(max-width:900px){.steps{grid-template-columns:1fr 1fr}.step{border:0;margin:0;padding-right:20px}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}}
+
+/* background */
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(40px,7vw,100px)}
+.tl{border-top:1px solid var(--ink)}
+.tl article{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:28px 0;border-bottom:1px solid var(--rule)}
+.when{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);padding-top:7px}
+.tl h3{font:500 24px/1.25 var(--serif)}
+.tl .org{font-size:14px;color:var(--brass);letter-spacing:.03em;margin:3px 0 10px}
+.tl p{font-size:15px;color:var(--soft)}
+.sk{border-top:1px solid var(--ink)}
+.sk div{padding:20px 0;border-bottom:1px solid var(--rule)}
+.sk h4{font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--mute);margin-bottom:8px}
+.sk p{font-size:15px;line-height:1.75}
+.sub{font:400 30px/1.1 var(--serif);margin:0 0 22px}
+@media(max-width:900px){.two{grid-template-columns:1fr}.tl article{grid-template-columns:1fr;gap:4px}}
+
+/* recognition */
+.rec{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ink)}
+.rec div{padding:30px 30px 6px 0}
+.rec .big{font:400 clamp(40px,4.5vw,58px)/1 var(--serif);color:var(--navy)}
+.rec .big sup{font-size:.45em}
+.rec p{font-size:14.5px;color:var(--soft);margin-top:12px}
+@media(max-width:760px){.rec{grid-template-columns:1fr}}
+
+/* contact */
+.contact{background:var(--navy);color:#EDE8DE;border:0}
+.contact .eyebrow{color:var(--brass2)}
+.contact h2{font:400 clamp(42px,6.4vw,92px)/1.02 var(--serif);letter-spacing:-.015em;margin:24px 0 50px;max-width:14em}
+.contact h2 em{color:var(--brass2)}
+.clinks{display:flex;flex-wrap:wrap;gap:16px 46px;align-items:baseline;border-top:1px solid rgba(237,232,222,.22);padding-top:30px}
+.clinks a,.clinks button{all:unset;cursor:pointer;font:400 clamp(20px,2.1vw,26px)/1.3 var(--serif)}
+.clinks button:hover{color:var(--brass2)}
+.clinks .u{padding-bottom:3px}
+.cnote{margin-top:44px;font-size:13.5px;color:rgba(237,232,222,.62);letter-spacing:.02em}
+.copied{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--brass2);opacity:0;transition:opacity .4s}
+.copied.on{opacity:1}
+footer{background:var(--navy);color:rgba(237,232,222,.5);font-size:12px;letter-spacing:.12em;text-transform:uppercase}
+footer .w{display:flex;justify-content:space-between;padding-top:26px;padding-bottom:30px;border-top:1px solid rgba(237,232,222,.14)}
+
+/* reveal */
+.r{opacity:0;transform:translateY(18px);transition:opacity 1.1s var(--ease),transform 1.1s var(--ease)}
+.r.in{opacity:1;transform:none}
+.d1{transition-delay:.12s}.d2{transition-delay:.24s}.d3{transition-delay:.36s}.d4{transition-delay:.48s}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.r{opacity:1;transform:none}html{scroll-behavior:auto}}
+@media print{header,.hero-foot{display:none}.r{opacity:1;transform:none}.body{grid-template-rows:1fr}}
+</style>
+</head>
+<body>
+
+<header id="hd"><div class="w">
+  <a class="mark" href="#top">Imane Mourid<i>.</i></a>
+  <nav aria-label="Main">
+    <a class="nl u" href="#work"><span class="en">Work</span><span class="fr">Projets</span></a>
+    <a class="nl u" href="#approach"><span class="en">Approach</span><span class="fr">Méthode</span></a>
+    <a class="nl u" href="#background"><span class="en">Background</span><span class="fr">Parcours</span></a>
+    <a class="nl u" href="#contact">Contact</a>
+    <div class="lang" role="group" aria-label="Language"><button id="b-en" aria-pressed="true">EN</button><button id="b-fr" aria-pressed="false">FR</button></div>
+  </nav>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="w">
+  <div class="hero-grid">
+    <div>
+      <p class="eyebrow r">Data &amp; AI Engineer · Casablanca</p>
+      <h1 class="r d1"><span class="en">From business questions to <em>decisions</em>.</span><span class="fr">Des questions métier aux <em>décisions</em>.</span></h1>
+      <p class="lede r d2"><span class="en">I design generative AI tools and dashboards for business teams, and I carry them from the first conversation with the client to the final presentation.</span><span class="fr">Je conçois des outils d'IA générative et des tableaux de bord pour les équipes métier, et je les porte du premier échange avec le client jusqu'à la restitution finale.</span></p>
+    </div>
+    <dl class="facts r d3">
+      <div><dt><span class="en">Currently</span><span class="fr">Aujourd'hui</span></dt><dd>Capgemini Engineering<br><span style="color:var(--mute)"><span class="en">Data &amp; AI Engineer, since March 2026</span><span class="fr">Data &amp; AI Engineer, depuis mars 2026</span></span></dd></div>
+      <div><dt><span class="en">Education</span><span class="fr">Formation</span></dt><dd><span class="en">Engineer's degree, Computer Science (MIAGE)</span><span class="fr">Diplôme d'ingénieur en informatique (MIAGE)</span><br><span style="color:var(--mute)">EMSI · 2026</span></dd></div>
+      <div><dt><span class="en">Focus</span><span class="fr">Domaines</span></dt><dd><span class="en">Generative AI · Business intelligence · Data science</span><span class="fr">IA générative · Business intelligence · Data science</span></dd></div>
+      <div><dt><span class="en">Languages</span><span class="fr">Langues</span></dt><dd><span class="en">Arabic · French · English</span><span class="fr">Arabe · Français · Anglais</span></dd></div>
+    </dl>
+  </div>
+  <div class="hero-foot r d4"><div class="scroll"><span></span><b style="font-weight:400" class="en">Selected work below</b><b style="font-weight:400" class="fr">Projets ci-dessous</b></div><div>Casablanca</div></div>
+</div></div>
+
+<section id="work"><div class="w">
+  <div class="sh r">
+    <div><span class="eyebrow">01</span><h2><span class="en">Selected work</span><span class="fr">Projets choisis</span></h2></div>
+    <p><span class="en">A few projects in generative AI, business intelligence and data science. Open each one for the context, my role and the tools.</span><span class="fr">Quelques projets en IA générative, business intelligence et data science. Ouvrez chacun pour le contexte, mon rôle et les outils.</span></p>
+  </div>
+
+  <div class="work r">
+    <div class="item open">
+      <button class="row" aria-expanded="true"><span class="num">i.</span><span class="ttl"><span class="en">Generative AI summary agent</span><span class="fr">Agent IA de synthèse</span></span><span class="meta"><span class="en">Client engagement · 2026</span><span class="fr">Mission client · 2026</span></span><span class="pm"></span></button>
+      <div class="body"><div><div class="detail">
+        <p class="sum"><span class="en">An AI agent that reads quality and after-sales information and writes clear, structured summaries that business teams can act on. Built end to end, from scoping the need to presenting the result to the client.</span><span class="fr">Un agent IA qui lit les informations qualité et après-vente et rédige des synthèses claires et structurées, directement exploitables par les équipes métier. Construit de bout en bout, du cadrage du besoin à la présentation au client.</span></p>
+        <dl><div><dt><span class="en">Context</span><span class="fr">Contexte</span></dt><dd><span class="en">Industrial client, automotive</span><span class="fr">Client industriel, automobile</span></dd></div><div><dt><span class="en">Role</span><span class="fr">Rôle</span></dt><dd><span class="en">Design, build, client presentation</span><span class="fr">Conception, réalisation, restitution</span></dd></div><div><dt><span class="en">Tools</span><span class="fr">Outils</span></dt><dd>LLM · RAG · LangGraph · Python</dd></div></dl>
+      </div></div></div>
+    </div>
+    <div class="item">
+      <button class="row" aria-expanded="false"><span class="num">ii.</span><span class="ttl"><span class="en">Operations dashboards</span><span class="fr">Tableaux de bord de pilotage</span></span><span class="meta"><span class="en">Client engagement · 2026</span><span class="fr">Mission client · 2026</span></span><span class="pm"></span></button>
+      <div class="body"><div><div class="detail">
+        <p class="sum"><span class="en">KPIs and Power BI dashboards to follow operational performance, incidents and flows, built on data cleaned and merged from several sources, with Python automation that reduces manual preparation.</span><span class="fr">Des KPI et des tableaux de bord Power BI pour suivre la performance opérationnelle, les incidents et les flux, sur des données nettoyées et fusionnées depuis plusieurs sources, avec une automatisation Python qui réduit la préparation manuelle.</span></p>
+        <dl><div><dt><span class="en">Context</span><span class="fr">Contexte</span></dt><dd><span class="en">Industrial client, automotive</span><span class="fr">Client industriel, automobile</span></dd></div><div><dt><span class="en">Role</span><span class="fr">Rôle</span></dt><dd><span class="en">KPI design, data preparation, dashboards</span><span class="fr">Choix des KPI, préparation des données, tableaux de bord</span></dd></div><div><dt><span class="en">Tools</span><span class="fr">Outils</span></dt><dd>Power BI · DAX · Power Query · Python · SQL</dd></div></dl>
+      </div></div></div>
+    </div>
+    <div class="item">
+      <button class="row" aria-expanded="false"><span class="num">iii.</span><span class="ttl"><span class="en">Multi-agent analytics platform</span><span class="fr">Plateforme d'analyse multi-agents</span></span><span class="meta"><span class="en">Personal project</span><span class="fr">Projet personnel</span></span><span class="pm"></span></button>
+      <div class="body"><div><div class="detail">
+        <p class="sum"><span class="en">Several LLM agents share the analysis of business data, each with its own task, and deliver one structured report through a web application.</span><span class="fr">Plusieurs agents LLM se répartissent l'analyse de données d'entreprise, chacun avec sa tâche, et livrent un rapport structuré via une application web.</span></p>
+        <dl><div><dt><span class="en">Role</span><span class="fr">Rôle</span></dt><dd><span class="en">Architecture and development</span><span class="fr">Architecture et développement</span></dd></div><div><dt><span class="en">Tools</span><span class="fr">Outils</span></dt><dd><span class="en">AI agents</span><span class="fr">Agents IA</span> · FastAPI · React</dd></div></dl>
+      </div></div></div>
+    </div>
+    <div class="item">
+      <button class="row" aria-expanded="false"><span class="num">iv.</span><span class="ttl"><span class="en">Health risk prediction</span><span class="fr">Prédiction de risque santé</span></span><span class="meta">Data science</span><span class="pm"></span></button>
+      <div class="body"><div><div class="detail">
+        <p class="sum"><span class="en">A classification model that predicts a health risk from patient data, with careful data preparation and a full evaluation of its performance.</span><span class="fr">Un modèle de classification qui prédit un risque de santé à partir de données patients, avec une préparation soignée des données et une évaluation complète de ses performances.</span></p>
+        <dl><div><dt><span class="en">Role</span><span class="fr">Rôle</span></dt><dd><span class="en">Data preparation, modelling, evaluation</span><span class="fr">Préparation, modélisation, évaluation</span></dd></div><div><dt><span class="en">Tools</span><span class="fr">Outils</span></dt><dd>Python · Pandas · Scikit-learn</dd></div></dl>
+      </div></div></div>
+    </div>
+  </div>
+  <p class="note r"><span class="en">Client work is described without confidential data or client names.</span><span class="fr">Les missions client sont décrites sans données confidentielles ni nom de client.</span></p>
+</div></section>
+
+<section id="approach"><div class="w">
+  <div class="sh r">
+    <div><span class="eyebrow">02</span><h2><span class="en">How I work</span><span class="fr">Ma méthode</span></h2></div>
+    <p><span class="en">The technology matters less than the decision it supports. Each project follows the same four steps.</span><span class="fr">La technologie compte moins que la décision qu'elle éclaire. Chaque projet suit les mêmes quatre étapes.</span></p>
+  </div>
+  <div class="steps">
+    <div class="step r"><div class="n">I</div><h3><span class="en">Listen</span><span class="fr">Écouter</span></h3><p><span class="en">Understand the business question and who will use the answer.</span><span class="fr">Comprendre la question métier et qui utilisera la réponse.</span></p></div>
+    <div class="step r d1"><div class="n">II</div><h3><span class="en">Prepare</span><span class="fr">Préparer</span></h3><p><span class="en">Clean, check and bring together the data so it can be trusted.</span><span class="fr">Nettoyer, vérifier et réunir les données pour qu'on puisse s'y fier.</span></p></div>
+    <div class="step r d2"><div class="n">III</div><h3><span class="en">Build</span><span class="fr">Construire</span></h3><p><span class="en">The simplest tool that answers well: an agent, a model or a dashboard.</span><span class="fr">L'outil le plus simple qui répond bien : un agent, un modèle ou un tableau de bord.</span></p></div>
+    <div class="step r d3"><div class="n">IV</div><h3><span class="en">Explain</span><span class="fr">Expliquer</span></h3><p><span class="en">Present findings and recommendations in the language of the business.</span><span class="fr">Présenter résultats et recommandations dans le langage du métier.</span></p></div>
+  </div>
+</div></section>
+
+<section id="background"><div class="w">
+  <div class="sh r">
+    <div><span class="eyebrow">03</span><h2><span class="en">Background</span><span class="fr">Parcours</span></h2></div>
+    <p><span class="en">An engineering education, a first role in consulting, and a steady interest in turning data into something useful.</span><span class="fr">Une formation d'ingénieure, un premier poste en conseil, et un intérêt constant pour rendre les données utiles.</span></p>
+  </div>
+  <div class="two">
+    <div class="tl r">
+      <article><div class="when"><span class="en">Mar 2026 — Now</span><span class="fr">Mars 2026 — Auj.</span></div><div><h3>Data &amp; AI Engineer</h3><div class="org">Capgemini Engineering · Casablanca</div><p><span class="en">Generative AI, Power BI and data quality for an industrial client; requirements gathering and presentations to business and technical stakeholders.</span><span class="fr">IA générative, Power BI et qualité des données pour un client industriel ; recueil des besoins et restitutions aux interlocuteurs métier et techniques.</span></p></div></article>
+      <article><div class="when">2025</div><div><h3><span class="en">Data &amp; Software Intern</span><span class="fr">Stagiaire Data &amp; Développement</span></h3><div class="org">Diravenir · Casablanca</div><p><span class="en">Structured business data in SQL and built indicators that support decisions.</span><span class="fr">Structuration de données métier en SQL et indicateurs d'aide à la décision.</span></p></div></article>
+      <article><div class="when">2024</div><div><h3><span class="en">Software Development Intern</span><span class="fr">Stagiaire Développement logiciel</span></h3><div class="org">Attijariwafa Bank · Casablanca</div><p><span class="en">HR platform: SQL data model, business rules and application development.</span><span class="fr">Plateforme RH : modèle de données SQL, règles métier et développement applicatif.</span></p></div></article>
+      <article><div class="when">2023 — 2026</div><div><h3><span class="en">Engineer's degree, Computer Science</span><span class="fr">Diplôme d'ingénieur en informatique</span></h3><div class="org">EMSI · MIAGE</div></div></article>
+    </div>
+    <div class="r d1">
+      <h3 class="sub"><span class="en">Skills</span><span class="fr">Compétences</span></h3>
+      <div class="sk">
+        <div><h4><span class="en">Generative AI</span><span class="fr">IA générative</span></h4><p>LLM, RAG, LangGraph, <span class="en">AI agents, prompt engineering</span><span class="fr">agents IA, prompt engineering</span></p></div>
+        <div><h4>Data science</h4><p>Python, Pandas, NumPy, Scikit-learn, TensorFlow, Keras</p></div>
+        <div><h4>Data &amp; BI</h4><p>SQL, Power BI, DAX, Power Query, ETL, <span class="en">data quality</span><span class="fr">qualité des données</span></p></div>
+        <div><h4><span class="en">Development</span><span class="fr">Développement</span></h4><p>FastAPI, React, Node.js, Git, Oracle APEX</p></div>
+        <div><h4><span class="en">Consulting</span><span class="fr">Conseil</span></h4><p><span class="en">Requirements gathering, stakeholder presentations, Agile</span><span class="fr">Recueil des besoins, restitution, méthodes agiles</span></p></div>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="recognition"><div class="w">
+  <div class="sh r">
+    <div><span class="eyebrow">04</span><h2><span class="en">Recognition</span><span class="fr">Distinctions</span></h2></div>
+    <p></p>
+  </div>
+  <div class="rec">
+    <div class="r"><div class="big">3<sup><span class="en">rd</span><span class="fr">e</span></sup></div><p><span class="en">Hult Prize 2025, project led in a team of two.</span><span class="fr">Hult Prize 2025, projet porté en binôme.</span></p></div>
+    <div class="r d1"><div class="big">Oracle</div><p>APEX Cloud Developer <span class="en">certification</span><span class="fr">(certification)</span>.</p></div>
+    <div class="r d2"><div class="big">Coursera</div><p><span class="en">Power BI and Python certificates.</span><span class="fr">Certificats Power BI et Python.</span></p></div>
+  </div>
+</div></section>
+
+<section id="contact" class="contact"><div class="w">
+  <span class="eyebrow r">05 · Contact</span>
+  <h2 class="r d1"><span class="en">Let's talk about your <em>data &amp; AI</em> projects.</span><span class="fr">Parlons de vos projets <em>data &amp; IA</em>.</span></h2>
+  <div class="clinks r d2">
+    <button id="mail" class="u"><span class="en">Show my email</span><span class="fr">Afficher mon e-mail</span></button>
+    <a class="u" href="https://linkedin.com/in/imane-mourid-716793371" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    <a class="u" href="https://github.com/imen-mo" target="_blank" rel="noopener noreferrer">GitHub</a>
+    <span class="copied" id="cp"><span class="en">Copied</span><span class="fr">Copié</span></span>
+  </div>
+  <p class="cnote r d3"><span class="en">CV and phone number shared on request.</span><span class="fr">CV et numéro de téléphone communiqués sur demande.</span></p>
+</div></section>
+</main>
+<footer><div class="w"><span>© 2026 Imane Mourid</span><span>Casablanca</span></div></footer>
+
+<script>
+(()=>{
+const root=document.documentElement;
+const setL=l=>{root.dataset.l=l;root.lang=l;document.getElementById('b-en').setAttribute('aria-pressed',l==='en');document.getElementById('b-fr').setAttribute('aria-pressed',l==='fr');try{localStorage.setItem('im-lang',l)}catch(e){}};
+let s=null;try{s=localStorage.getItem('im-lang')}catch(e){}
+setL(s||((navigator.language||'').startsWith('fr')?'fr':'en'));
+document.getElementById('b-en').onclick=()=>setL('en');
+document.getElementById('b-fr').onclick=()=>setL('fr');
+
+const hd=document.getElementById('hd');
+const onS=()=>hd.classList.toggle('s',scrollY>20);addEventListener('scroll',onS,{passive:true});onS();
+
+document.querySelectorAll('.row').forEach(b=>b.addEventListener('click',()=>{
+  const it=b.parentElement,o=it.classList.toggle('open');b.setAttribute('aria-expanded',o);
+}));
+
+const els=document.querySelectorAll('.r');
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+  els.forEach(el=>io.observe(el));
+}else els.forEach(el=>el.classList.add('in'));
+
+const m=document.getElementById('mail');let shown=false;
+m.addEventListener('click',()=>{
+  const a=['mouridaimane','gmail','com'],addr=a[0]+'@'+a[1]+'.'+a[2];
+  if(!shown){m.textContent=addr;shown=true;return}
+  if(navigator.clipboard){navigator.clipboard.writeText(addr).then(()=>{const c=document.getElementById('cp');c.classList.add('on');setTimeout(()=>c.classList.remove('on'),1600)})}
+  location.href='mailto:'+addr;
+});
+})();
+</script>
+</body>
+</html>
